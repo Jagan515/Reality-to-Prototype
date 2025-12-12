@@ -1,0 +1,7 @@
+{
+  "name": "Reality-to-Prototype",
+  "description": "Scan real-world objects to generate digital 3D prototypes and Three.js code using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
